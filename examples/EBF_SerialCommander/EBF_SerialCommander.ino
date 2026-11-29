@@ -86,7 +86,7 @@ void setup()
 	// EBF error reporting interface should be set before the initialization
 	EBF.SetErrorHandlerSerial(serial);
 
-	// EBF is the first thing that should be initialized, with the maximum timers to be used
+	// EBF is the first thing that should be initialized.
 	EBF.Init(16);
 
 	serial.Init();
