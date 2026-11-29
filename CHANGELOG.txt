@@ -1,3 +1,19 @@
+Version 0.4.0
+	Bare-metal implementation access to the chips is moved to HAL directory with EBF_HAL_xx named files. Allows easier reuse of the code.
+	Fixes and enhancements of I2CDevice implementation with additional usefull APIs.
+	PnP 4Inputs module implementation.
+	PnP 8Inputs module implementation.
+	Fix possible code stuck in SparkFun and Seeed text LCDs handling code.
+	Fix memory allocation problem with using PnP HUBs.
+	ISR processing optimization that might better catch fast interrupt changes.
+	EBF_Led fading API change to receive update time (in mSec) instead of number of steps.
+	Adding number of blinks implementation to the EBF_Led.
+	Enhance error processing in the whole EBF code. Allowing addition of GetLastError() API.
+	STTS22H temperature sensor code changes to have all the conversions in the HAL class.
+	Adding TMP102 sensor implementation.
+	Adding 1RGB LED module implementation with LP5815 driver.
+	Add EBF_SerialCommander class as a parser for string commands via Serial or UART.
+
 Version 0.3.2
 	Timers initialization change. Will be initialized in the same way as other HAL instances, with a global variable.
 
